@@ -1,8 +1,6 @@
 def triple_attack(damage_one, damage_two, damage_three):
     return damage_one + damage_two + damage_three
-# Не трогай код ниже этой строки
 
-# Это первая тройная атака
 attack_one = 2
 attack_two = 4
 attack_three = 3
@@ -12,7 +10,6 @@ print("Получаем урон для", attack_one, attack_two, "и", attack_t
 print(first_triple_attack_damage, "очков урона нанесено!")
 print("=====================================")
 
-# Это вторая тройная атака
 attack_four = -1
 attack_five = 10
 attack_six = 5
